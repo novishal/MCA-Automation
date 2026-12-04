@@ -1,0 +1,53 @@
+
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Company data and Excel files
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+
+# Credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets/
+
+# Downloaded files
+Downloads/
+downloads/
+
+# Debug screenshots
+mca_export_dropdown_debug.png
+mca_image_not_found.png
+mca_export_not_found.png
+mca_download_failed_*.png
+mca_search_result_*.png
+
+# Logs
+*.log
+desktop.ini
+# Local test files
+testMca.py
+testExcelData.py
+desktop.ini
+
+# Other local test data
+testPyData.xlsx
+MCA_Retrieved_Details.xlsx
+# Files not to upload
+mca_services_match_check.png
+debug_cin_heading.png
+search_icon.png
+testMca.py
+testExcelData.py
+desktop.ini
+keyBoardTest.py
+# Company data
+testPyData.xlsx
+MCA_Retrieved_Details.xlsx
