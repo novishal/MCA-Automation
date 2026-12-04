@@ -1,0 +1,5 @@
+pandas
+pyautogui
+openpyxl
+Pillow
+opencv-python
